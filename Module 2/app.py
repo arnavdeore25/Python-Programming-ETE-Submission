@@ -4,6 +4,8 @@ import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 
+from pathlib import Path
+
 st.set_page_config(
     page_title="End Trimester Exam",
     page_icon="🎓",
@@ -16,7 +18,8 @@ st.write("Submitted By Deore Arnav Ravindra - 2647119")
 
 st.divider()
 
-df = pd.read_csv("StudentPerformanceFactors.csv")
+BASE_DIR = Path(__file__).parent
+df = pd.read_csv(BASE_DIR / "StudentPerformanceFactors.csv")
 
 for col in df.columns:
     if df[col].isnull().any():
