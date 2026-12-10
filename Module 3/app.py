@@ -4,9 +4,12 @@ import pandas as pd
 import sqlite3
 import os
 
+from pathlib import Path
+
 st.set_page_config(page_title="End Trimester Exam", page_icon="🎓", layout="wide")
 
-DB_NAME = "student_performance.db"
+BASE_DIR = Path(__file__).parent
+DB_NAME = str(BASE_DIR / "student_performance.db")
 
 def get_connection():
     return sqlite3.connect(DB_NAME)
@@ -53,9 +56,7 @@ def insert_csv_data():
     count = cursor.fetchone()[0]
 
     if count == 0:
-        if os.path.exists("StudentPerformanceFactors.csv"):
-            file_path = "StudentPerformanceFactors.csv"
-
+        file_path = str(BASE_DIR / "StudentPerformanceFactors.csv")
         if os.path.exists(file_path):
             df = pd.read_csv(file_path)
 
