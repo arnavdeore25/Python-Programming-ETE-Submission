@@ -7,19 +7,33 @@ This repository has been created for the **End Trimester Examination (ETE) submi
 ```text
 Python-Programming-ETE-Submission/
 │
+├── Final Application/
+│   ├── .streamlit/
+│   │   └── config.toml
+│   ├── app.py
+│   ├── StudentPerformanceFactors.csv
+│   └── student_performance.db
+│
 ├── Module 1/
 │   ├── q1.py
 │   ├── StudentPerformanceFactors.csv
 │   └── Updated_StudentPerformanceFactors.csv
 │
 ├── Module 2/
+│   ├── .streamlit/
+│   │   └── config.toml
 │   ├── app.py
 │   └── StudentPerformanceFactors.csv
 │
-└── Module 3/
-    ├── app.py
-    ├── student_performance.db
-    └── StudentPerformanceFactors.csv
+├── Module 3/
+│   ├── .streamlit/
+│   │   └── config.toml
+│   ├── app.py
+│   ├── student_performance.db
+│   └── StudentPerformanceFactors.csv
+│
+├── requirements.txt
+└── README.md
 ```
 
 **Submitted by:** Deore Arnav Ravindra  
